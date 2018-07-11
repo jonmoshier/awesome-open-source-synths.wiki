@@ -1,0 +1,1 @@
+This is a test to test github's wiki functionality. I'm totally open to using this as a place to collect information about DIY synth builds but at this point.... just a test.
